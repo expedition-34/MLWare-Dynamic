@@ -1,0 +1,14 @@
+{
+  "banking_trojan": 1,
+  "benign": 2,
+  "botnet_ddos_spam": 3,
+  "coinminer": 4,
+  "infostealer": 5,
+  "keylogger": 6,
+  "loader_dropper": 7,
+  "misc_other": 8,
+  "ransomware": 9,
+  "rat_backdoor": 10,
+  "rootkit_wiper_bootkit": 11,
+  "worm": 12
+}

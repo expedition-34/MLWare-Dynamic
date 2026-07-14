@@ -1,0 +1,1586 @@
+[
+  {
+    "family": "bancteian",
+    "original_label_id": 21,
+    "superfamily": "banking_trojan",
+    "superfamily_label_id": 1
+  },
+  {
+    "family": "bebloh",
+    "original_label_id": 24,
+    "superfamily": "banking_trojan",
+    "superfamily_label_id": 1
+  },
+  {
+    "family": "blackmoon",
+    "original_label_id": 31,
+    "superfamily": "banking_trojan",
+    "superfamily_label_id": 1
+  },
+  {
+    "family": "citadel",
+    "original_label_id": 48,
+    "superfamily": "banking_trojan",
+    "superfamily_label_id": 1
+  },
+  {
+    "family": "corebot",
+    "original_label_id": 53,
+    "superfamily": "banking_trojan",
+    "superfamily_label_id": 1
+  },
+  {
+    "family": "dridexloader",
+    "original_label_id": 71,
+    "superfamily": "banking_trojan",
+    "superfamily_label_id": 1
+  },
+  {
+    "family": "emotet",
+    "original_label_id": 76,
+    "superfamily": "banking_trojan",
+    "superfamily_label_id": 1
+  },
+  {
+    "family": "gozi",
+    "original_label_id": 96,
+    "superfamily": "banking_trojan",
+    "superfamily_label_id": 1
+  },
+  {
+    "family": "icedid",
+    "original_label_id": 104,
+    "superfamily": "banking_trojan",
+    "superfamily_label_id": 1
+  },
+  {
+    "family": "ngcukaclipbanker",
+    "original_label_id": 151,
+    "superfamily": "banking_trojan",
+    "superfamily_label_id": 1
+  },
+  {
+    "family": "phishbank",
+    "original_label_id": 161,
+    "superfamily": "banking_trojan",
+    "superfamily_label_id": 1
+  },
+  {
+    "family": "qadars",
+    "original_label_id": 172,
+    "superfamily": "banking_trojan",
+    "superfamily_label_id": 1
+  },
+  {
+    "family": "qbot",
+    "original_label_id": 173,
+    "superfamily": "banking_trojan",
+    "superfamily_label_id": 1
+  },
+  {
+    "family": "shifu",
+    "original_label_id": 200,
+    "superfamily": "banking_trojan",
+    "superfamily_label_id": 1
+  },
+  {
+    "family": "shinobuclipper",
+    "original_label_id": 201,
+    "superfamily": "banking_trojan",
+    "superfamily_label_id": 1
+  },
+  {
+    "family": "shylock",
+    "original_label_id": 202,
+    "superfamily": "banking_trojan",
+    "superfamily_label_id": 1
+  },
+  {
+    "family": "tinba",
+    "original_label_id": 223,
+    "superfamily": "banking_trojan",
+    "superfamily_label_id": 1
+  },
+  {
+    "family": "trickbot",
+    "original_label_id": 228,
+    "superfamily": "banking_trojan",
+    "superfamily_label_id": 1
+  },
+  {
+    "family": "zeus",
+    "original_label_id": 260,
+    "superfamily": "banking_trojan",
+    "superfamily_label_id": 1
+  },
+  {
+    "family": "zeuspanda",
+    "original_label_id": 261,
+    "superfamily": "banking_trojan",
+    "superfamily_label_id": 1
+  },
+  {
+    "family": "zeusvariant",
+    "original_label_id": 262,
+    "superfamily": "banking_trojan",
+    "superfamily_label_id": 1
+  },
+  {
+    "family": "benign",
+    "original_label_id": 25,
+    "superfamily": "benign",
+    "superfamily_label_id": 2
+  },
+  {
+    "family": "bunitu",
+    "original_label_id": 43,
+    "superfamily": "botnet_ddos_spam",
+    "superfamily_label_id": 3
+  },
+  {
+    "family": "cutwail",
+    "original_label_id": 59,
+    "superfamily": "botnet_ddos_spam",
+    "superfamily_label_id": 3
+  },
+  {
+    "family": "darkddoser",
+    "original_label_id": 62,
+    "superfamily": "botnet_ddos_spam",
+    "superfamily_label_id": 3
+  },
+  {
+    "family": "dorkbot",
+    "original_label_id": 69,
+    "superfamily": "botnet_ddos_spam",
+    "superfamily_label_id": 3
+  },
+  {
+    "family": "necurs",
+    "original_label_id": 148,
+    "superfamily": "botnet_ddos_spam",
+    "superfamily_label_id": 3
+  },
+  {
+    "family": "nitol",
+    "original_label_id": 152,
+    "superfamily": "botnet_ddos_spam",
+    "superfamily_label_id": 3
+  },
+  {
+    "family": "phorpiex",
+    "original_label_id": 163,
+    "superfamily": "botnet_ddos_spam",
+    "superfamily_label_id": 3
+  },
+  {
+    "family": "simay",
+    "original_label_id": 204,
+    "superfamily": "botnet_ddos_spam",
+    "superfamily_label_id": 3
+  },
+  {
+    "family": "simda",
+    "original_label_id": 205,
+    "superfamily": "botnet_ddos_spam",
+    "superfamily_label_id": 3
+  },
+  {
+    "family": "socks",
+    "original_label_id": 210,
+    "superfamily": "botnet_ddos_spam",
+    "superfamily_label_id": 3
+  },
+  {
+    "family": "tofsee",
+    "original_label_id": 224,
+    "superfamily": "botnet_ddos_spam",
+    "superfamily_label_id": 3
+  },
+  {
+    "family": "vflooder",
+    "original_label_id": 236,
+    "superfamily": "botnet_ddos_spam",
+    "superfamily_label_id": 3
+  },
+  {
+    "family": "yoddos",
+    "original_label_id": 253,
+    "superfamily": "botnet_ddos_spam",
+    "superfamily_label_id": 3
+  },
+  {
+    "family": "zombie",
+    "original_label_id": 263,
+    "superfamily": "botnet_ddos_spam",
+    "superfamily_label_id": 3
+  },
+  {
+    "family": "randolfminer",
+    "original_label_id": 177,
+    "superfamily": "coinminer",
+    "superfamily_label_id": 4
+  },
+  {
+    "family": "agenttesla",
+    "original_label_id": 3,
+    "superfamily": "infostealer",
+    "superfamily_label_id": 5
+  },
+  {
+    "family": "arkeistealer",
+    "original_label_id": 12,
+    "superfamily": "infostealer",
+    "superfamily_label_id": 5
+  },
+  {
+    "family": "aurorastealer",
+    "original_label_id": 16,
+    "superfamily": "infostealer",
+    "superfamily_label_id": 5
+  },
+  {
+    "family": "azorult",
+    "original_label_id": 17,
+    "superfamily": "infostealer",
+    "superfamily_label_id": 5
+  },
+  {
+    "family": "blankgrabber",
+    "original_label_id": 35,
+    "superfamily": "infostealer",
+    "superfamily_label_id": 5
+  },
+  {
+    "family": "blitzedgrabber",
+    "original_label_id": 36,
+    "superfamily": "infostealer",
+    "superfamily_label_id": 5
+  },
+  {
+    "family": "bombermangrabber",
+    "original_label_id": 39,
+    "superfamily": "infostealer",
+    "superfamily_label_id": 5
+  },
+  {
+    "family": "crealstealer",
+    "original_label_id": 55,
+    "superfamily": "infostealer",
+    "superfamily_label_id": 5
+  },
+  {
+    "family": "crime24stealer",
+    "original_label_id": 56,
+    "superfamily": "infostealer",
+    "superfamily_label_id": 5
+  },
+  {
+    "family": "cryptbot",
+    "original_label_id": 57,
+    "superfamily": "infostealer",
+    "superfamily_label_id": 5
+  },
+  {
+    "family": "datastealer",
+    "original_label_id": 65,
+    "superfamily": "infostealer",
+    "superfamily_label_id": 5
+  },
+  {
+    "family": "eternitystealer",
+    "original_label_id": 78,
+    "superfamily": "infostealer",
+    "superfamily_label_id": 5
+  },
+  {
+    "family": "formbook",
+    "original_label_id": 84,
+    "superfamily": "infostealer",
+    "superfamily_label_id": 5
+  },
+  {
+    "family": "hazardtokengrabber",
+    "original_label_id": 101,
+    "superfamily": "infostealer",
+    "superfamily_label_id": 5
+  },
+  {
+    "family": "kpotstealer",
+    "original_label_id": 116,
+    "superfamily": "infostealer",
+    "superfamily_label_id": 5
+  },
+  {
+    "family": "krakenstealer",
+    "original_label_id": 117,
+    "superfamily": "infostealer",
+    "superfamily_label_id": 5
+  },
+  {
+    "family": "lokibot",
+    "original_label_id": 126,
+    "superfamily": "infostealer",
+    "superfamily_label_id": 5
+  },
+  {
+    "family": "lucifertokengrabber",
+    "original_label_id": 128,
+    "superfamily": "infostealer",
+    "superfamily_label_id": 5
+  },
+  {
+    "family": "lummastealer",
+    "original_label_id": 130,
+    "superfamily": "infostealer",
+    "superfamily_label_id": 5
+  },
+  {
+    "family": "lunagrabber",
+    "original_label_id": 131,
+    "superfamily": "infostealer",
+    "superfamily_label_id": 5
+  },
+  {
+    "family": "mercurialgrabber",
+    "original_label_id": 136,
+    "superfamily": "infostealer",
+    "superfamily_label_id": 5
+  },
+  {
+    "family": "moiststealer",
+    "original_label_id": 142,
+    "superfamily": "infostealer",
+    "superfamily_label_id": 5
+  },
+  {
+    "family": "pony",
+    "original_label_id": 168,
+    "superfamily": "infostealer",
+    "superfamily_label_id": 5
+  },
+  {
+    "family": "raccoonstealer",
+    "original_label_id": 175,
+    "superfamily": "infostealer",
+    "superfamily_label_id": 5
+  },
+  {
+    "family": "redline",
+    "original_label_id": 179,
+    "superfamily": "infostealer",
+    "superfamily_label_id": 5
+  },
+  {
+    "family": "stealerium",
+    "original_label_id": 215,
+    "superfamily": "infostealer",
+    "superfamily_label_id": 5
+  },
+  {
+    "family": "stormkitty",
+    "original_label_id": 218,
+    "superfamily": "infostealer",
+    "superfamily_label_id": 5
+  },
+  {
+    "family": "thundergrabber",
+    "original_label_id": 222,
+    "superfamily": "infostealer",
+    "superfamily_label_id": 5
+  },
+  {
+    "family": "umbralstealer",
+    "original_label_id": 231,
+    "superfamily": "infostealer",
+    "superfamily_label_id": 5
+  },
+  {
+    "family": "vidarstealer",
+    "original_label_id": 237,
+    "superfamily": "infostealer",
+    "superfamily_label_id": 5
+  },
+  {
+    "family": "ytstealer",
+    "original_label_id": 254,
+    "superfamily": "infostealer",
+    "superfamily_label_id": 5
+  },
+  {
+    "family": "a310logger",
+    "original_label_id": 1,
+    "superfamily": "keylogger",
+    "superfamily_label_id": 6
+  },
+  {
+    "family": "ardamaxkeylogger",
+    "original_label_id": 11,
+    "superfamily": "keylogger",
+    "superfamily_label_id": 6
+  },
+  {
+    "family": "hawkeyereborn",
+    "original_label_id": 100,
+    "superfamily": "keylogger",
+    "superfamily_label_id": 6
+  },
+  {
+    "family": "knightlogger",
+    "original_label_id": 114,
+    "superfamily": "keylogger",
+    "superfamily_label_id": 6
+  },
+  {
+    "family": "snakekeylogger",
+    "original_label_id": 209,
+    "superfamily": "keylogger",
+    "superfamily_label_id": 6
+  },
+  {
+    "family": "amadey",
+    "original_label_id": 8,
+    "superfamily": "loader_dropper",
+    "superfamily_label_id": 7
+  },
+  {
+    "family": "andromeda",
+    "original_label_id": 10,
+    "superfamily": "loader_dropper",
+    "superfamily_label_id": 7
+  },
+  {
+    "family": "bazarloader",
+    "original_label_id": 22,
+    "superfamily": "loader_dropper",
+    "superfamily_label_id": 7
+  },
+  {
+    "family": "beamloader",
+    "original_label_id": 23,
+    "superfamily": "loader_dropper",
+    "superfamily_label_id": 7
+  },
+  {
+    "family": "betabot",
+    "original_label_id": 28,
+    "superfamily": "loader_dropper",
+    "superfamily_label_id": 7
+  },
+  {
+    "family": "dbatloader",
+    "original_label_id": 66,
+    "superfamily": "loader_dropper",
+    "superfamily_label_id": 7
+  },
+  {
+    "family": "gruntstager",
+    "original_label_id": 98,
+    "superfamily": "loader_dropper",
+    "superfamily_label_id": 7
+  },
+  {
+    "family": "guloader",
+    "original_label_id": 99,
+    "superfamily": "loader_dropper",
+    "superfamily_label_id": 7
+  },
+  {
+    "family": "loadernyan",
+    "original_label_id": 121,
+    "superfamily": "loader_dropper",
+    "superfamily_label_id": 7
+  },
+  {
+    "family": "nymaim",
+    "original_label_id": 156,
+    "superfamily": "loader_dropper",
+    "superfamily_label_id": 7
+  },
+  {
+    "family": "smokeloader",
+    "original_label_id": 208,
+    "superfamily": "loader_dropper",
+    "superfamily_label_id": 7
+  },
+  {
+    "family": "spatet",
+    "original_label_id": 212,
+    "superfamily": "loader_dropper",
+    "superfamily_label_id": 7
+  },
+  {
+    "family": "upatre",
+    "original_label_id": 233,
+    "superfamily": "loader_dropper",
+    "superfamily_label_id": 7
+  },
+  {
+    "family": "aar",
+    "original_label_id": 2,
+    "superfamily": "misc_other",
+    "superfamily_label_id": 8
+  },
+  {
+    "family": "allergen",
+    "original_label_id": 7,
+    "superfamily": "misc_other",
+    "superfamily_label_id": 8
+  },
+  {
+    "family": "asackytrojan",
+    "original_label_id": 13,
+    "superfamily": "misc_other",
+    "superfamily_label_id": 8
+  },
+  {
+    "family": "asomallog",
+    "original_label_id": 14,
+    "superfamily": "misc_other",
+    "superfamily_label_id": 8
+  },
+  {
+    "family": "balrok",
+    "original_label_id": 20,
+    "superfamily": "misc_other",
+    "superfamily_label_id": 8
+  },
+  {
+    "family": "benjamin",
+    "original_label_id": 26,
+    "superfamily": "misc_other",
+    "superfamily_label_id": 8
+  },
+  {
+    "family": "bodelph",
+    "original_label_id": 38,
+    "superfamily": "misc_other",
+    "superfamily_label_id": 8
+  },
+  {
+    "family": "chisburg",
+    "original_label_id": 47,
+    "superfamily": "misc_other",
+    "superfamily_label_id": 8
+  },
+  {
+    "family": "codungi",
+    "original_label_id": 50,
+    "superfamily": "misc_other",
+    "superfamily_label_id": 8
+  },
+  {
+    "family": "comame",
+    "original_label_id": 51,
+    "superfamily": "misc_other",
+    "superfamily_label_id": 8
+  },
+  {
+    "family": "conustr",
+    "original_label_id": 52,
+    "superfamily": "misc_other",
+    "superfamily_label_id": 8
+  },
+  {
+    "family": "doina",
+    "original_label_id": 68,
+    "superfamily": "misc_other",
+    "superfamily_label_id": 8
+  },
+  {
+    "family": "drolnux",
+    "original_label_id": 72,
+    "superfamily": "misc_other",
+    "superfamily_label_id": 8
+  },
+  {
+    "family": "dungcoi",
+    "original_label_id": 73,
+    "superfamily": "misc_other",
+    "superfamily_label_id": 8
+  },
+  {
+    "family": "eggnog",
+    "original_label_id": 74,
+    "superfamily": "misc_other",
+    "superfamily_label_id": 8
+  },
+  {
+    "family": "fakefolder",
+    "original_label_id": 79,
+    "superfamily": "misc_other",
+    "superfamily_label_id": 8
+  },
+  {
+    "family": "fasong",
+    "original_label_id": 81,
+    "superfamily": "misc_other",
+    "superfamily_label_id": 8
+  },
+  {
+    "family": "fesber",
+    "original_label_id": 82,
+    "superfamily": "misc_other",
+    "superfamily_label_id": 8
+  },
+  {
+    "family": "fugrafa",
+    "original_label_id": 85,
+    "superfamily": "misc_other",
+    "superfamily_label_id": 8
+  },
+  {
+    "family": "futurax",
+    "original_label_id": 86,
+    "superfamily": "misc_other",
+    "superfamily_label_id": 8
+  },
+  {
+    "family": "gigex",
+    "original_label_id": 92,
+    "superfamily": "misc_other",
+    "superfamily_label_id": 8
+  },
+  {
+    "family": "gleamal",
+    "original_label_id": 94,
+    "superfamily": "misc_other",
+    "superfamily_label_id": 8
+  },
+  {
+    "family": "greame",
+    "original_label_id": 97,
+    "superfamily": "misc_other",
+    "superfamily_label_id": 8
+  },
+  {
+    "family": "hilgild",
+    "original_label_id": 102,
+    "superfamily": "misc_other",
+    "superfamily_label_id": 8
+  },
+  {
+    "family": "imperium",
+    "original_label_id": 106,
+    "superfamily": "misc_other",
+    "superfamily_label_id": 8
+  },
+  {
+    "family": "kawaiiunicorn",
+    "original_label_id": 108,
+    "superfamily": "misc_other",
+    "superfamily_label_id": 8
+  },
+  {
+    "family": "khalesi",
+    "original_label_id": 110,
+    "superfamily": "misc_other",
+    "superfamily_label_id": 8
+  },
+  {
+    "family": "kovter",
+    "original_label_id": 115,
+    "superfamily": "misc_other",
+    "superfamily_label_id": 8
+  },
+  {
+    "family": "krol",
+    "original_label_id": 118,
+    "superfamily": "misc_other",
+    "superfamily_label_id": 8
+  },
+  {
+    "family": "lightmoon",
+    "original_label_id": 119,
+    "superfamily": "misc_other",
+    "superfamily_label_id": 8
+  },
+  {
+    "family": "lockdown",
+    "original_label_id": 123,
+    "superfamily": "misc_other",
+    "superfamily_label_id": 8
+  },
+  {
+    "family": "ludbaruma",
+    "original_label_id": 129,
+    "superfamily": "misc_other",
+    "superfamily_label_id": 8
+  },
+  {
+    "family": "lydra",
+    "original_label_id": 132,
+    "superfamily": "misc_other",
+    "superfamily_label_id": 8
+  },
+  {
+    "family": "macoute",
+    "original_label_id": 133,
+    "superfamily": "misc_other",
+    "superfamily_label_id": 8
+  },
+  {
+    "family": "malex",
+    "original_label_id": 134,
+    "superfamily": "misc_other",
+    "superfamily_label_id": 8
+  },
+  {
+    "family": "mira",
+    "original_label_id": 138,
+    "superfamily": "misc_other",
+    "superfamily_label_id": 8
+  },
+  {
+    "family": "moarider",
+    "original_label_id": 139,
+    "superfamily": "misc_other",
+    "superfamily_label_id": 8
+  },
+  {
+    "family": "mofin",
+    "original_label_id": 140,
+    "superfamily": "misc_other",
+    "superfamily_label_id": 8
+  },
+  {
+    "family": "mofksys",
+    "original_label_id": 141,
+    "superfamily": "misc_other",
+    "superfamily_label_id": 8
+  },
+  {
+    "family": "moonlight",
+    "original_label_id": 143,
+    "superfamily": "misc_other",
+    "superfamily_label_id": 8
+  },
+  {
+    "family": "mumador",
+    "original_label_id": 144,
+    "superfamily": "misc_other",
+    "superfamily_label_id": 8
+  },
+  {
+    "family": "musecador",
+    "original_label_id": 145,
+    "superfamily": "misc_other",
+    "superfamily_label_id": 8
+  },
+  {
+    "family": "nevereg",
+    "original_label_id": 150,
+    "superfamily": "misc_other",
+    "superfamily_label_id": 8
+  },
+  {
+    "family": "nofear",
+    "original_label_id": 154,
+    "superfamily": "misc_other",
+    "superfamily_label_id": 8
+  },
+  {
+    "family": "picsys",
+    "original_label_id": 164,
+    "superfamily": "misc_other",
+    "superfamily_label_id": 8
+  },
+  {
+    "family": "pistolar",
+    "original_label_id": 165,
+    "superfamily": "misc_other",
+    "superfamily_label_id": 8
+  },
+  {
+    "family": "prepscram",
+    "original_label_id": 169,
+    "superfamily": "misc_other",
+    "superfamily_label_id": 8
+  },
+  {
+    "family": "regul",
+    "original_label_id": 180,
+    "superfamily": "misc_other",
+    "superfamily_label_id": 8
+  },
+  {
+    "family": "remindme",
+    "original_label_id": 182,
+    "superfamily": "misc_other",
+    "superfamily_label_id": 8
+  },
+  {
+    "family": "ridnu",
+    "original_label_id": 184,
+    "superfamily": "misc_other",
+    "superfamily_label_id": 8
+  },
+  {
+    "family": "rikihaki",
+    "original_label_id": 185,
+    "superfamily": "misc_other",
+    "superfamily_label_id": 8
+  },
+  {
+    "family": "rotinom",
+    "original_label_id": 186,
+    "superfamily": "misc_other",
+    "superfamily_label_id": 8
+  },
+  {
+    "family": "sacanph",
+    "original_label_id": 190,
+    "superfamily": "misc_other",
+    "superfamily_label_id": 8
+  },
+  {
+    "family": "scar",
+    "original_label_id": 194,
+    "superfamily": "misc_other",
+    "superfamily_label_id": 8
+  },
+  {
+    "family": "schwarzesonne",
+    "original_label_id": 195,
+    "superfamily": "misc_other",
+    "superfamily_label_id": 8
+  },
+  {
+    "family": "servstart",
+    "original_label_id": 196,
+    "superfamily": "misc_other",
+    "superfamily_label_id": 8
+  },
+  {
+    "family": "sfone",
+    "original_label_id": 197,
+    "superfamily": "misc_other",
+    "superfamily_label_id": 8
+  },
+  {
+    "family": "shample",
+    "original_label_id": 199,
+    "superfamily": "misc_other",
+    "superfamily_label_id": 8
+  },
+  {
+    "family": "sirat",
+    "original_label_id": 206,
+    "superfamily": "misc_other",
+    "superfamily_label_id": 8
+  },
+  {
+    "family": "skybag",
+    "original_label_id": 207,
+    "superfamily": "misc_other",
+    "superfamily_label_id": 8
+  },
+  {
+    "family": "soltern",
+    "original_label_id": 211,
+    "superfamily": "misc_other",
+    "superfamily_label_id": 8
+  },
+  {
+    "family": "stihat",
+    "original_label_id": 216,
+    "superfamily": "misc_other",
+    "superfamily_label_id": 8
+  },
+  {
+    "family": "syla",
+    "original_label_id": 220,
+    "superfamily": "misc_other",
+    "superfamily_label_id": 8
+  },
+  {
+    "family": "torr",
+    "original_label_id": 225,
+    "superfamily": "misc_other",
+    "superfamily_label_id": 8
+  },
+  {
+    "family": "toxetris",
+    "original_label_id": 226,
+    "superfamily": "misc_other",
+    "superfamily_label_id": 8
+  },
+  {
+    "family": "turkoj",
+    "original_label_id": 229,
+    "superfamily": "misc_other",
+    "superfamily_label_id": 8
+  },
+  {
+    "family": "unruy",
+    "original_label_id": 232,
+    "superfamily": "misc_other",
+    "superfamily_label_id": 8
+  },
+  {
+    "family": "vilsel",
+    "original_label_id": 238,
+    "superfamily": "misc_other",
+    "superfamily_label_id": 8
+  },
+  {
+    "family": "wahrecks",
+    "original_label_id": 242,
+    "superfamily": "misc_other",
+    "superfamily_label_id": 8
+  },
+  {
+    "family": "wanker",
+    "original_label_id": 243,
+    "superfamily": "misc_other",
+    "superfamily_label_id": 8
+  },
+  {
+    "family": "wenper",
+    "original_label_id": 245,
+    "superfamily": "misc_other",
+    "superfamily_label_id": 8
+  },
+  {
+    "family": "windex",
+    "original_label_id": 246,
+    "superfamily": "misc_other",
+    "superfamily_label_id": 8
+  },
+  {
+    "family": "yuner",
+    "original_label_id": 255,
+    "superfamily": "misc_other",
+    "superfamily_label_id": 8
+  },
+  {
+    "family": "zepfod",
+    "original_label_id": 258,
+    "superfamily": "misc_other",
+    "superfamily_label_id": 8
+  },
+  {
+    "family": "zeromax",
+    "original_label_id": 259,
+    "superfamily": "misc_other",
+    "superfamily_label_id": 8
+  },
+  {
+    "family": "babuk",
+    "original_label_id": 18,
+    "superfamily": "ransomware",
+    "superfamily_label_id": 9
+  },
+  {
+    "family": "cerber",
+    "original_label_id": 45,
+    "superfamily": "ransomware",
+    "superfamily_label_id": 9
+  },
+  {
+    "family": "chaos",
+    "original_label_id": 46,
+    "superfamily": "ransomware",
+    "superfamily_label_id": 9
+  },
+  {
+    "family": "cryptowall",
+    "original_label_id": 58,
+    "superfamily": "ransomware",
+    "superfamily_label_id": 9
+  },
+  {
+    "family": "gandcrab",
+    "original_label_id": 89,
+    "superfamily": "ransomware",
+    "superfamily_label_id": 9
+  },
+  {
+    "family": "gimemo",
+    "original_label_id": 93,
+    "superfamily": "ransomware",
+    "superfamily_label_id": 9
+  },
+  {
+    "family": "goldeneye",
+    "original_label_id": 95,
+    "superfamily": "ransomware",
+    "superfamily_label_id": 9
+  },
+  {
+    "family": "jigsaw",
+    "original_label_id": 107,
+    "superfamily": "ransomware",
+    "superfamily_label_id": 9
+  },
+  {
+    "family": "lockbit",
+    "original_label_id": 122,
+    "superfamily": "ransomware",
+    "superfamily_label_id": 9
+  },
+  {
+    "family": "locky",
+    "original_label_id": 124,
+    "superfamily": "ransomware",
+    "superfamily_label_id": 9
+  },
+  {
+    "family": "pandora",
+    "original_label_id": 159,
+    "superfamily": "ransomware",
+    "superfamily_label_id": 9
+  },
+  {
+    "family": "phobos",
+    "original_label_id": 162,
+    "superfamily": "ransomware",
+    "superfamily_label_id": 9
+  },
+  {
+    "family": "ryuk",
+    "original_label_id": 189,
+    "superfamily": "ransomware",
+    "superfamily_label_id": 9
+  },
+  {
+    "family": "sage",
+    "original_label_id": 191,
+    "superfamily": "ransomware",
+    "superfamily_label_id": 9
+  },
+  {
+    "family": "stopransomware",
+    "original_label_id": 217,
+    "superfamily": "ransomware",
+    "superfamily_label_id": 9
+  },
+  {
+    "family": "wannacry",
+    "original_label_id": 244,
+    "superfamily": "ransomware",
+    "superfamily_label_id": 9
+  },
+  {
+    "family": "agobot",
+    "original_label_id": 4,
+    "superfamily": "rat_backdoor",
+    "superfamily_label_id": 10
+  },
+  {
+    "family": "albertinorat",
+    "original_label_id": 5,
+    "superfamily": "rat_backdoor",
+    "superfamily_label_id": 10
+  },
+  {
+    "family": "amrat",
+    "original_label_id": 9,
+    "superfamily": "rat_backdoor",
+    "superfamily_label_id": 10
+  },
+  {
+    "family": "asyncrat",
+    "original_label_id": 15,
+    "superfamily": "rat_backdoor",
+    "superfamily_label_id": 10
+  },
+  {
+    "family": "babylonrat",
+    "original_label_id": 19,
+    "superfamily": "rat_backdoor",
+    "superfamily_label_id": 10
+  },
+  {
+    "family": "berbew",
+    "original_label_id": 27,
+    "superfamily": "rat_backdoor",
+    "superfamily_label_id": 10
+  },
+  {
+    "family": "bifrose",
+    "original_label_id": 29,
+    "superfamily": "rat_backdoor",
+    "superfamily_label_id": 10
+  },
+  {
+    "family": "bitrat",
+    "original_label_id": 30,
+    "superfamily": "rat_backdoor",
+    "superfamily_label_id": 10
+  },
+  {
+    "family": "blacknetrat",
+    "original_label_id": 32,
+    "superfamily": "rat_backdoor",
+    "superfamily_label_id": 10
+  },
+  {
+    "family": "blackshades",
+    "original_label_id": 33,
+    "superfamily": "rat_backdoor",
+    "superfamily_label_id": 10
+  },
+  {
+    "family": "bladabindi",
+    "original_label_id": 34,
+    "superfamily": "rat_backdoor",
+    "superfamily_label_id": 10
+  },
+  {
+    "family": "boratrat",
+    "original_label_id": 40,
+    "superfamily": "rat_backdoor",
+    "superfamily_label_id": 10
+  },
+  {
+    "family": "bozok",
+    "original_label_id": 41,
+    "superfamily": "rat_backdoor",
+    "superfamily_label_id": 10
+  },
+  {
+    "family": "buterat",
+    "original_label_id": 44,
+    "superfamily": "rat_backdoor",
+    "superfamily_label_id": 10
+  },
+  {
+    "family": "cobaltstrike",
+    "original_label_id": 49,
+    "superfamily": "rat_backdoor",
+    "superfamily_label_id": 10
+  },
+  {
+    "family": "cosmicduke",
+    "original_label_id": 54,
+    "superfamily": "rat_backdoor",
+    "superfamily_label_id": 10
+  },
+  {
+    "family": "cybergate",
+    "original_label_id": 60,
+    "superfamily": "rat_backdoor",
+    "superfamily_label_id": 10
+  },
+  {
+    "family": "darkcomet",
+    "original_label_id": 61,
+    "superfamily": "rat_backdoor",
+    "superfamily_label_id": 10
+  },
+  {
+    "family": "darkstrat",
+    "original_label_id": 63,
+    "superfamily": "rat_backdoor",
+    "superfamily_label_id": 10
+  },
+  {
+    "family": "darktrackrat",
+    "original_label_id": 64,
+    "superfamily": "rat_backdoor",
+    "superfamily_label_id": 10
+  },
+  {
+    "family": "dcrat",
+    "original_label_id": 67,
+    "superfamily": "rat_backdoor",
+    "superfamily_label_id": 10
+  },
+  {
+    "family": "drat",
+    "original_label_id": 70,
+    "superfamily": "rat_backdoor",
+    "superfamily_label_id": 10
+  },
+  {
+    "family": "eloshrat",
+    "original_label_id": 75,
+    "superfamily": "rat_backdoor",
+    "superfamily_label_id": 10
+  },
+  {
+    "family": "farfli",
+    "original_label_id": 80,
+    "superfamily": "rat_backdoor",
+    "superfamily_label_id": 10
+  },
+  {
+    "family": "flawedammyy",
+    "original_label_id": 83,
+    "superfamily": "rat_backdoor",
+    "superfamily_label_id": 10
+  },
+  {
+    "family": "ghost",
+    "original_label_id": 91,
+    "superfamily": "rat_backdoor",
+    "superfamily_label_id": 10
+  },
+  {
+    "family": "hupigon",
+    "original_label_id": 103,
+    "superfamily": "rat_backdoor",
+    "superfamily_label_id": 10
+  },
+  {
+    "family": "imminent",
+    "original_label_id": 105,
+    "superfamily": "rat_backdoor",
+    "superfamily_label_id": 10
+  },
+  {
+    "family": "keydoor",
+    "original_label_id": 109,
+    "superfamily": "rat_backdoor",
+    "superfamily_label_id": 10
+  },
+  {
+    "family": "kibokakrat",
+    "original_label_id": 111,
+    "superfamily": "rat_backdoor",
+    "superfamily_label_id": 10
+  },
+  {
+    "family": "kingspy",
+    "original_label_id": 113,
+    "superfamily": "rat_backdoor",
+    "superfamily_label_id": 10
+  },
+  {
+    "family": "limebackdoor",
+    "original_label_id": 120,
+    "superfamily": "rat_backdoor",
+    "superfamily_label_id": 10
+  },
+  {
+    "family": "loda",
+    "original_label_id": 125,
+    "superfamily": "rat_backdoor",
+    "superfamily_label_id": 10
+  },
+  {
+    "family": "mewsspy",
+    "original_label_id": 137,
+    "superfamily": "rat_backdoor",
+    "superfamily_label_id": 10
+  },
+  {
+    "family": "nanocore",
+    "original_label_id": 147,
+    "superfamily": "rat_backdoor",
+    "superfamily_label_id": 10
+  },
+  {
+    "family": "netwire",
+    "original_label_id": 149,
+    "superfamily": "rat_backdoor",
+    "superfamily_label_id": 10
+  },
+  {
+    "family": "njratlime",
+    "original_label_id": 153,
+    "superfamily": "rat_backdoor",
+    "superfamily_label_id": 10
+  },
+  {
+    "family": "orcus",
+    "original_label_id": 157,
+    "superfamily": "rat_backdoor",
+    "superfamily_label_id": 10
+  },
+  {
+    "family": "patchwork",
+    "original_label_id": 160,
+    "superfamily": "rat_backdoor",
+    "superfamily_label_id": 10
+  },
+  {
+    "family": "pluto",
+    "original_label_id": 166,
+    "superfamily": "rat_backdoor",
+    "superfamily_label_id": 10
+  },
+  {
+    "family": "poisonivy",
+    "original_label_id": 167,
+    "superfamily": "rat_backdoor",
+    "superfamily_label_id": 10
+  },
+  {
+    "family": "prorat",
+    "original_label_id": 170,
+    "superfamily": "rat_backdoor",
+    "superfamily_label_id": 10
+  },
+  {
+    "family": "pytelegramrat",
+    "original_label_id": 171,
+    "superfamily": "rat_backdoor",
+    "superfamily_label_id": 10
+  },
+  {
+    "family": "quasarrat",
+    "original_label_id": 174,
+    "superfamily": "rat_backdoor",
+    "superfamily_label_id": 10
+  },
+  {
+    "family": "ramsay",
+    "original_label_id": 176,
+    "superfamily": "rat_backdoor",
+    "superfamily_label_id": 10
+  },
+  {
+    "family": "rbot",
+    "original_label_id": 178,
+    "superfamily": "rat_backdoor",
+    "superfamily_label_id": 10
+  },
+  {
+    "family": "remcosrat",
+    "original_label_id": 181,
+    "superfamily": "rat_backdoor",
+    "superfamily_label_id": 10
+  },
+  {
+    "family": "revengerat",
+    "original_label_id": 183,
+    "superfamily": "rat_backdoor",
+    "superfamily_label_id": 10
+  },
+  {
+    "family": "rozena",
+    "original_label_id": 188,
+    "superfamily": "rat_backdoor",
+    "superfamily_label_id": 10
+  },
+  {
+    "family": "sakularat",
+    "original_label_id": 192,
+    "superfamily": "rat_backdoor",
+    "superfamily_label_id": 10
+  },
+  {
+    "family": "salgorea",
+    "original_label_id": 193,
+    "superfamily": "rat_backdoor",
+    "superfamily_label_id": 10
+  },
+  {
+    "family": "shadownc",
+    "original_label_id": 198,
+    "superfamily": "rat_backdoor",
+    "superfamily_label_id": 10
+  },
+  {
+    "family": "spygate",
+    "original_label_id": 213,
+    "superfamily": "rat_backdoor",
+    "superfamily_label_id": 10
+  },
+  {
+    "family": "spynet",
+    "original_label_id": 214,
+    "superfamily": "rat_backdoor",
+    "superfamily_label_id": 10
+  },
+  {
+    "family": "tempedreve",
+    "original_label_id": 221,
+    "superfamily": "rat_backdoor",
+    "superfamily_label_id": 10
+  },
+  {
+    "family": "toxiceye",
+    "original_label_id": 227,
+    "superfamily": "rat_backdoor",
+    "superfamily_label_id": 10
+  },
+  {
+    "family": "turnedup",
+    "original_label_id": 230,
+    "superfamily": "rat_backdoor",
+    "superfamily_label_id": 10
+  },
+  {
+    "family": "urelas",
+    "original_label_id": 234,
+    "superfamily": "rat_backdoor",
+    "superfamily_label_id": 10
+  },
+  {
+    "family": "venom",
+    "original_label_id": 235,
+    "superfamily": "rat_backdoor",
+    "superfamily_label_id": 10
+  },
+  {
+    "family": "virusrat",
+    "original_label_id": 239,
+    "superfamily": "rat_backdoor",
+    "superfamily_label_id": 10
+  },
+  {
+    "family": "xpertrat",
+    "original_label_id": 248,
+    "superfamily": "rat_backdoor",
+    "superfamily_label_id": 10
+  },
+  {
+    "family": "xrat",
+    "original_label_id": 249,
+    "superfamily": "rat_backdoor",
+    "superfamily_label_id": 10
+  },
+  {
+    "family": "xredrat",
+    "original_label_id": 250,
+    "superfamily": "rat_backdoor",
+    "superfamily_label_id": 10
+  },
+  {
+    "family": "xtreme",
+    "original_label_id": 251,
+    "superfamily": "rat_backdoor",
+    "superfamily_label_id": 10
+  },
+  {
+    "family": "xwormrat",
+    "original_label_id": 252,
+    "superfamily": "rat_backdoor",
+    "superfamily_label_id": 10
+  },
+  {
+    "family": "zaidbackdoor",
+    "original_label_id": 256,
+    "superfamily": "rat_backdoor",
+    "superfamily_label_id": 10
+  },
+  {
+    "family": "zegost",
+    "original_label_id": 257,
+    "superfamily": "rat_backdoor",
+    "superfamily_label_id": 10
+  },
+  {
+    "family": "zxshell",
+    "original_label_id": 264,
+    "superfamily": "rat_backdoor",
+    "superfamily_label_id": 10
+  },
+  {
+    "family": "gameoverbootkit",
+    "original_label_id": 88,
+    "superfamily": "rootkit_wiper_bootkit",
+    "superfamily_label_id": 11
+  },
+  {
+    "family": "killmbr",
+    "original_label_id": 112,
+    "superfamily": "rootkit_wiper_bootkit",
+    "superfamily_label_id": 11
+  },
+  {
+    "family": "memz",
+    "original_label_id": 135,
+    "superfamily": "rootkit_wiper_bootkit",
+    "superfamily_label_id": 11
+  },
+  {
+    "family": "rovnix",
+    "original_label_id": 187,
+    "superfamily": "rootkit_wiper_bootkit",
+    "superfamily_label_id": 11
+  },
+  {
+    "family": "allaple",
+    "original_label_id": 6,
+    "superfamily": "worm",
+    "superfamily_label_id": 12
+  },
+  {
+    "family": "bobax",
+    "original_label_id": 37,
+    "superfamily": "worm",
+    "superfamily_label_id": 12
+  },
+  {
+    "family": "brontok",
+    "original_label_id": 42,
+    "superfamily": "worm",
+    "superfamily_label_id": 12
+  },
+  {
+    "family": "esreverworm",
+    "original_label_id": 77,
+    "superfamily": "worm",
+    "superfamily_label_id": 12
+  },
+  {
+    "family": "gamarue",
+    "original_label_id": 87,
+    "superfamily": "worm",
+    "superfamily_label_id": 12
+  },
+  {
+    "family": "ganelp",
+    "original_label_id": 90,
+    "superfamily": "worm",
+    "superfamily_label_id": 12
+  },
+  {
+    "family": "lovgate",
+    "original_label_id": 127,
+    "superfamily": "worm",
+    "superfamily_label_id": 12
+  },
+  {
+    "family": "mydoom",
+    "original_label_id": 146,
+    "superfamily": "worm",
+    "superfamily_label_id": 12
+  },
+  {
+    "family": "nuqel",
+    "original_label_id": 155,
+    "superfamily": "worm",
+    "superfamily_label_id": 12
+  },
+  {
+    "family": "palevo",
+    "original_label_id": 158,
+    "superfamily": "worm",
+    "superfamily_label_id": 12
+  },
+  {
+    "family": "sillyp2p",
+    "original_label_id": 203,
+    "superfamily": "worm",
+    "superfamily_label_id": 12
+  },
+  {
+    "family": "surubatworm",
+    "original_label_id": 219,
+    "superfamily": "worm",
+    "superfamily_label_id": 12
+  },
+  {
+    "family": "vobfus",
+    "original_label_id": 240,
+    "superfamily": "worm",
+    "superfamily_label_id": 12
+  },
+  {
+    "family": "wabot",
+    "original_label_id": 241,
+    "superfamily": "worm",
+    "superfamily_label_id": 12
+  },
+  {
+    "family": "wormyfier",
+    "original_label_id": 247,
+    "superfamily": "worm",
+    "superfamily_label_id": 12
+  }
+]
